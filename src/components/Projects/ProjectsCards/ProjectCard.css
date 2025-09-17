@@ -1,0 +1,100 @@
+.right-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 200px;
+}
+
+.view-link {
+  padding: 0.3rem 0.7rem;
+  border-radius: 5%;
+  background: rgb(50, 181, 202);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.view-link:hover {
+  color: #00cfff;
+  background: #ffffff;
+  text-decoration: underline;
+}
+
+
+.image-tech {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;      /* top-align the badges with the image */
+  gap: 1.5rem;
+  flex-wrap: nowrap;            /* keep them on one row on large screens */
+}
+
+.desc{
+    text-align: justify;
+    margin-top: 20px;
+    font-size:smaller
+}
+
+.cover-pic {
+  width: 250px;
+  height: auto;
+  object-fit: cover;
+  flex: 0 0 220px;              
+}
+
+.tech-stack-container {
+  display: flex;
+  flex-wrap: wrap;              /* badges themselves can wrap */
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex: 1 1 auto;               /* take the remaining horizontal space */
+  min-width: 200px;             /* avoid collapsing too much */
+}
+
+.tech-tag {
+  background: rgb(50, 181, 202);
+  color: black;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  text-align: center;
+}
+
+.project-card {
+  background: #0f222a;
+  border-radius: 0.65rem;
+  border: 1.5px solid rgb(42, 225, 253);
+  padding: 1.5rem;
+  margin: 0 1rem;
+}
+
+.project-card h5 {              /* or change your JSX to h6 */
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-bottom: 0.7rem;
+}
+
+/* List bullets */
+
+@media (max-width: 768px) {
+  .image-tech {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+  }
+
+  .project-card {
+    margin: 0;
+  }
+
+  .project-card h5 {
+    font-size: 0.95rem;
+  }
+
+  
+}

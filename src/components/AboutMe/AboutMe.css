@@ -1,0 +1,20 @@
+.box{
+    text-align: justify;
+    border: 1.5px solid #68cbcb;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 10%;
+    
+}
+
+
+.head{
+    text-align: center;
+    border-bottom: 1.5px solid #68cbcb;
+}
+.about{
+    padding: 20px;
+    margin-top: 1%;
+   
+
+}

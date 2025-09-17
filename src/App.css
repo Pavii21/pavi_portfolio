@@ -1,0 +1,18 @@
+.container{
+  max-width: 1300px !important;
+  margin: 0 auto;
+  position: relative;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+section {
+  scroll-margin-top: 120px; /* match or slightly more than your navbar height */
+}
+
+@media (max-width: 1300px){
+  .container{
+    padding: 0 1.5rem;
+  }
+}

@@ -1,0 +1,47 @@
+.contact-container{
+    margin: 4rem 0;
+    position: relative;
+}
+
+.contact-container h5{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 3rem;
+}
+
+.title{
+    font-size: 1.7rem;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.contact-content{
+    display: flex;
+    gap: 3rem;
+}
+
+/* ✅ Grid for the logos */
+.contact-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2x2 layout */
+    gap: 2rem;
+    justify-items: center;
+}
+
+/* Responsive */
+@media (max-width:768px){
+    .contact-content{
+        flex-direction: column-reverse;
+    }
+
+    .contact-container h5{
+        font-size: 1.3rem;
+        margin-bottom: 2rem;
+    }
+
+    /* ✅ Stack icons in one column on smaller screens */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
